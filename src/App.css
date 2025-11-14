@@ -1,0 +1,360 @@
+*{
+  overflow-x: hidden;
+  
+}
+
+.togg{
+  margin-right: 10px;
+  border: none;
+}
+.contact-phone{
+  font-size: 16px;
+}
+
+.menu{
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 25px;
+  color: white;
+}
+.navbar-toggler:focus{
+  box-shadow: none !important;
+}
+.nav-key{
+  font-size: 20px;
+  font-weight: 700;
+  color: #00d1b2 !important;
+  text-transform: capitalize;
+}
+.nav-key:hover{
+  color: whitesmoke !important;
+
+}
+#section_one, .section2,.section3, .section4 ,#contact{
+  border-bottom: 1px solid white !important;
+}
+
+.nav-icon{
+  border: 2px solid #00d1b2;
+  height: 35px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-radius: 10px;
+}
+.nav-image{
+  color: white;
+  border-radius: 10px;
+}
+.myportfolio{
+  font-size: 25px !important;
+  font-weight: 700;
+  color: white;
+}
+.myportfolio:hover{
+  color: white;
+}
+.section1{
+  height: auto;
+  margin-top: 3%;
+  width: fit-content !important;
+
+  
+}
+.mypic{
+  border-radius: 50% !important;
+  
+  
+}
+.uppic{
+  box-shadow: 10px 10px 10px rgba(0, 255, 153, 0.5),  
+              -10px 10px 10px rgba(0, 255, 153, 0.5), 
+              10px -10px 10px rgba(0, 255, 153, 0.5), 
+              -10px -10px 10px rgba(0, 255, 153, 0.5);
+
+  margin: 15px;
+}
+.akash{
+  font-size: 40px;  
+}             
+.web{
+  font-size: 25px;              
+}
+.webdes{
+  font-size: 20px;               
+}
+.skill-item{
+  border-radius: 10px !important;
+}
+.section2{
+  height:auto;
+}
+
+
+
+/* card */
+
+.skill-heading{
+  height: 50px;
+}
+
+/* contact */
+.custom-dowload{
+  width:120px;
+  height: 50px;
+  overflow-y:hidden
+}
+.dowload{
+  font-size: 20px;
+  font-weight: 600;
+  
+}
+.custom-form{
+  border-radius: 10px !important;
+  background-color: rgba(65, 64, 64, 0.535);
+}
+.form-submit{
+  font-weight: 600;
+  height: 50px;
+  
+}
+
+/* project */
+.project-btn{
+  height: 50px;
+  background-color: rgb(0, 123, 255) !important;
+  color: white !important;
+  font-size: 20px !important;
+  font-weight: 600 !important;
+  border-radius: 10px !important;
+}
+
+/* project */
+.project-image{
+  transition: transform 1s ease-in-out;
+}
+
+.project-card:hover{
+  cursor: pointer;
+}
+.project-image:hover{
+  transform: scale(1.2);
+}
+
+
+
+
+
+
+.nav-bar{
+  width: 110% !important;
+}
+
+
+.project-card{
+  border-radius: 10px !important;
+  transform: translateY(0px);      /* Initially scaled down */  
+  transition: transform 0.3s ease;
+}
+
+.text-box{
+  height: 170px;
+}
+.btn-animated{
+  overflow-y: hidden !important;
+}
+.end{
+  font-size: 20px;
+}
+/* hover */
+
+/* home */
+.uppic:hover{
+box-shadow: 10px 10px 10px rgba(0, 255, 153, 0.8),  
+            -10px 10px 10px rgba(0, 255, 153, 0.8), 
+            10px -10px 10px rgba(0, 255, 153, 0.8), 
+            -10px -10px 10px rgba(0, 255, 153, 0.8);
+}
+/* contact-hover */
+.custom-dowload{
+  background-color: white !important;
+  border-radius: 20px !important;
+}
+.submit{
+  background-color: rgb(0, 123, 255) !important;
+  color: white !important;
+  border-radius: 10px !important;
+}
+
+.contact-social{
+  transform: translateY(0px);      /* Initially scaled down */  
+  transition: transform 0.3s ease;
+}
+.contact-social:hover{
+  transform: translateY(-10px);
+}
+.contact-social i{
+  color: #00d1b2;
+  padding: 5px;
+  border-radius: 10px;
+}
+.contact-social i:hover{
+  background-color:rgb(236, 72, 100);
+  color: white;
+}
+/* skill-hover */
+
+
+.skill-card{
+  border-radius: 15px !important;
+}
+.skill-card:hover{
+  background-color:rgb(236, 72, 100);
+  color: white;
+  cursor: pointer;
+}
+
+/* project-hover */
+.project-card:hover{
+  transform: translateY(-20px);
+
+}
+
+
+
+.tamil{
+  transform: translateY(0px);      /* Initially scaled down */  
+  transition: transform 0.3s ease;
+
+}
+.tamil:hover{
+  transform: translateY(-10px);
+}
+
+@media (max-width: 580px) {
+  .akash {
+    font-size: 35px; 
+  }
+  .web{
+    font-size: 20px;
+  }
+  .webdes{
+    font-size: 16px;
+  }
+  .mypic{
+    height: 200px !important;
+    margin-top: 100px;
+  }
+  .se2-img{
+    display: none;
+  }
+  .custom-form{
+    width: 350px !important;
+  }
+  .end{
+    font-size: 15px !important;
+  }
+}
+
+@media (max-width: 768px ) {
+  .se2-img{
+    display: none;
+  }
+  .akash {
+    font-size: 35px; 
+  }
+  .web{
+    font-size: 20px;
+  }
+  .webdes{
+    font-size: 16px;
+  }
+  .mypic{
+    height: 200px !important;
+    margin-top: 100px;
+  }
+  .se2-img{
+    display: none;
+  }
+}
+
+  @media (max-width: 400px) {
+    .akash {
+      font-size: 35px; 
+    }
+    .web{
+      font-size: 20px;
+    }
+    .webdes{
+      font-size: 16px;
+    }
+  }
+  
+
+@media (min-width: 992px) {
+  .responsive-text {
+    font-size: 24px; 
+  }
+  
+}
+
+@media (min-width: 1200px) {
+  .responsive-text {
+    font-size: 28px; 
+  }
+}
+
+
+#section_one{
+  height: 100vh;
+}
+
+.portfolio_heading{
+  color: #00d1b2 !important;
+}
+
+.sills_logo,.text_overflow{
+ overflow-y: hidden;
+}
+
+.login_error_message{
+  font-size: 10px;
+}
+.footer_container{
+  border-top: 1px solid white;
+    padding-top: 10px;
+}
+
+.message_container{
+  height: 100vh;
+}
+
+table .dropdown-menu {
+  position: absolute !important;
+  transform: translate3d(0, 40px, 0) !important;
+  z-index: 9999;
+}
+
+.action_btn{
+  min-width: 58px;
+}
+
+.projectedit_container{
+  padding-top: 73px !important;
+}
+
+
+ @keyframes slideIn {
+          from { 
+            opacity: 0; 
+            transform: translateX(50px); 
+          }
+          to { 
+            opacity: 1; 
+            transform: translateX(0); 
+          }
+        }
+
+        @keyframes underlineFill {
+          from { width: 100%; }
+          to { width: 0%; }
+        }
