@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import Skillcard from "./Skillcard";
 import { collection, onSnapshot } from "firebase/firestore";
 import { db } from "../firebase";
+import { motion } from "framer-motion";
 
 const Skills = () => {
   const [skills, setSkills] = useState([]);
@@ -18,18 +19,46 @@ const Skills = () => {
     return () => unsub();
   }, []);
 
+  // Animation variants
+  const containerVariants = {
+    hidden: { opacity: 0 },
+    show: {
+      opacity: 1,
+      transition: {
+        staggerChildren: 0.15,
+      },
+    },
+  };
+
   return (
-    <section
+    <motion.section
       id="skills"
       className="py-5 section3 bg-dark"
       style={{ borderBottom: "1px solid white" }}
+      initial={{ opacity: 0 }}
+      whileInView={{ opacity: 1 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.6 }}
     >
-      <div className="d-flex justify-content-start ms-5 text-decoration-underline align-items-center fs-1 portfolio_heading fw-bold">
+      {/* SECTION TITLE */}
+      <motion.div
+        className="d-flex justify-content-start ms-5 text-decoration-underline align-items-center fs-1 portfolio_heading fw-bold"
+        initial={{ y: 20, opacity: 0 }}
+        whileInView={{ y: 0, opacity: 1 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.6 }}
+      >
         Skills
-      </div>
+      </motion.div>
 
       <div className="container">
-        <div className="row p-5">
+        <motion.div
+          className="row p-5"
+          variants={containerVariants}
+          initial="hidden"
+          whileInView="show"
+          viewport={{ once: true }}
+        >
           {skills.map((skill) => (
             <Skillcard
               key={skill.id}
@@ -38,9 +67,9 @@ const Skills = () => {
               description={skill.description}
             />
           ))}
-        </div>
+        </motion.div>
       </div>
-    </section>
+    </motion.section>
   );
 };
 

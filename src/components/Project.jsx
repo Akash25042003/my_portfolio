@@ -1,6 +1,7 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from "react";
 import { collection, onSnapshot, orderBy, query } from "firebase/firestore";
 import { db } from "../firebase";
+import { motion } from "framer-motion";
 
 const Project = () => {
   const [projects, setProjects] = useState([]);
@@ -12,26 +13,77 @@ const Project = () => {
     );
 
     const unsub = onSnapshot(q, (snapshot) => {
-      setProjects(snapshot.docs.map((doc) => ({
-        id: doc.id,
-        ...doc.data()
-      })));
+      setProjects(
+        snapshot.docs.map((doc) => ({
+          id: doc.id,
+          ...doc.data(),
+        }))
+      );
     });
 
     return () => unsub();
   }, []);
 
+  // Container animation
+  const containerVariants = {
+    hidden: {},
+    show: {
+      transition: {
+        staggerChildren: 0.15,
+      },
+    },
+  };
+
+  // Card animation (NEW STYLE)
+  const cardVariants = {
+    hidden: {
+      opacity: 0,
+      scale: 0.92,
+    },
+    show: {
+      opacity: 1,
+      scale: 1,
+      transition: {
+        duration: 0.5,
+        ease: "easeOut",
+      },
+    },
+  };
+
   return (
-    <section className="section4 bg-dark text-light py-5" id="project">
-      <div className='d-flex justify-content-start ms-5 text-decoration-underline align-items-center fs-1 portfolio_heading fw-bold'>
+    <motion.section
+      className="section4 bg-dark text-light py-5"
+      id="project"
+      initial={{ opacity: 0 }}
+      whileInView={{ opacity: 1 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.6 }}
+    >
+      {/* TITLE */}
+      <motion.div
+        className="d-flex justify-content-start ms-5 text-decoration-underline align-items-center fs-1 portfolio_heading fw-bold"
+        initial={{ opacity: 0 }}
+        whileInView={{ opacity: 1 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.6 }}
+      >
         Projects
-      </div>
+      </motion.div>
 
       <div className="container">
-        <div className="row">
-
+        <motion.div
+          className="row"
+          variants={containerVariants}
+          initial="hidden"
+          whileInView="show"
+          viewport={{ once: true }}
+        >
           {projects.map((proj) => (
-            <div className="col-md-6 col-lg-4 d-flex" key={proj.id}>
+            <motion.div
+              className="col-md-6 col-lg-4 d-flex"
+              key={proj.id}
+              variants={cardVariants}
+            >
               <div className="card mb-4 project-card border-2 mt-5 d-flex flex-column w-100">
 
                 <img
@@ -63,12 +115,11 @@ const Project = () => {
                 </div>
 
               </div>
-            </div>
+            </motion.div>
           ))}
-
-        </div>
+        </motion.div>
       </div>
-    </section>
+    </motion.section>
   );
 };
 
