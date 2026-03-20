@@ -14,24 +14,28 @@ const About = () => {
 
   const introText = (
     <>
-      I'm Akash M, a passionate Full Stack Developer currently working at
-      <span style={highlightStyle}> Software Engineer Trainee at Imai Technologies</span>. I graduated with a
-      <span style={highlightStyle}> Bachelor of Engineering in Computer Science</span> from Government College of Engineering, Theni, achieving a
-      <span style={highlightStyle}> CGPA of 7.89</span>. I specialize in crafting full-stack web applications using modern JavaScript technologies.
+      I'm Akash M, a <span style={highlightStyle}>Full Stack Developer with 1 year of experience</span> currently working as a 
+      <span style={highlightStyle}> Software Engineer Trainee at Imai Technologies</span>. I completed my 
+      <span style={highlightStyle}> Bachelor of Engineering in Computer Science</span> with a CGPA of 
+      <span style={highlightStyle}> 7.89</span>. I specialize in building scalable and user-friendly web applications using modern technologies.
     </>
   );
 
   const journeyText = (
     <>
-      My journey into tech started with strong fundamentals in
-      <span style={highlightStyle}> HTML, CSS, JavaScript, JQuery, Bootstrap, Tailwind and React.js</span>, which I later expanded into full-stack development with
-      <span style={highlightStyle}> Node.js, GitHub, Express.js, SQL and MongoDB</span>. Working in a professional environment has helped me improve my ability to deliver scalable, maintainable, and efficient applications.
+      I began my professional journey at 
+      <span style={highlightStyle}> BrandCrock Private Limited</span>, where I worked as a Full Stack Developer and contributed to a POS-based product. 
+      I built responsive UI, developed REST APIs, and improved application performance.  
+      My core skills include 
+      <span style={highlightStyle}> HTML, CSS, JavaScript, jQuery, Bootstrap, Tailwind CSS, React.js</span> on the frontend, and 
+      <span style={highlightStyle}> Node.js, Express.js, MongoDB, and SQL</span> on the backend.
     </>
   );
 
   const passionText = (
     <>
-      I enjoy exploring the intersection of technology and creativity — building seamless, responsive interfaces and stable backend infrastructures that meet both business needs and user expectations.
+      I am passionate about building efficient full-stack applications that deliver seamless user experiences. 
+      I focus on writing clean, maintainable code and continuously improving my skills to stay updated with industry trends.
     </>
   );
 
